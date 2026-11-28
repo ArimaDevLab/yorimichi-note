@@ -124,18 +124,18 @@ footer{padding-bottom:calc(clamp(28px,4vw,56px) + var(--sab))}
     <div class="studio">
       <form class="form" id="f" autocomplete="off">
         <label for="nick">ニックネーム <small>（空欄なら「名無しの寄り道さん」）</small></label>
-        <input id="nick" maxlength="20" placeholder="例：とんかつ心理士">
+        <input id="nick" maxlength="20" placeholder="例：パン屋の元・建築女子">
         <div class="row2">
-          <div><label for="start">最初に選んだ道</label><input id="start" maxlength="40" placeholder="例：心理学部 臨床心理学科"></div>
-          <div><label for="via">寄り道 <small>（任意）</small></label><input id="via" maxlength="40" placeholder="例：大学院で2年"></div>
+          <div><label for="start">最初に選んだ道</label><input id="start" maxlength="40" placeholder="例：工学部 建築学科"></div>
+          <div><label for="via">寄り道 <small>（任意）</small></label><input id="via" maxlength="40" placeholder="例：設計事務所で1年"></div>
         </div>
         <label for="now">いまの場所</label>
-        <input id="now" maxlength="40" placeholder="例：お弁当屋さんで揚げ物担当">
+        <input id="now" maxlength="40" placeholder="例：街のパン屋さんで成形と店頭">
         <label for="gain">そこで活きていること</label>
-        <textarea id="gain" maxlength="140" placeholder="例：常連さんの「今日しんどい」を、表情で察せるようになった"></textarea>
+        <textarea id="gain" maxlength="140" placeholder="例：ショーケースの並べ方を、図面を引く感覚で考えられる"></textarea>
         <div class="hints" id="hints"></div>
         <label for="say">ひとこと <small>（任意）</small></label>
-        <textarea id="say" maxlength="140" placeholder="例：花嫁修行ってことにしてます笑"></textarea>
+        <textarea id="say" maxlength="140" placeholder="例：いまは生地の設計をしてます笑"></textarea>
         <div class="actions">
           <button class="btn" id="post" type="submit" disabled>投稿する</button>
           <button class="btn ghost" id="clear" type="button">クリア</button>
@@ -214,8 +214,8 @@ const HINTS=['人の話を聴く力','段取り力','手を動かす楽しさ','
 const REASONS=['悪口・誹謗中傷','差別的な内容','性的な内容','宣伝・勧誘・スパム','個人が特定される情報','その他'];
 const SAMPLES=[
  {id:'s1',nick:'夜勤明けの文学部',start:'文学部 日本文学科',via:'',now:'物流倉庫のシフトリーダー',gain:'マニュアルを「誰が読んでも分かる日本語」に書き直したら、新人さんのミスが減った',say:'卒論より読まれてる文章を書いてる',sample:true,t:3},
- {id:'s2',nick:'元・院生',start:'理学部 化学科',via:'修士で2年',now:'看護学校を出て看護師',gain:'薬の仕組みを化学から説明できるので、患者さんに安心してもらえる',say:'院卒が専門卒に。でも全部つながってた',sample:true,t:2},
- {id:'s3',nick:'まかない係',start:'心理学部 臨床心理学科',via:'',now:'仕出し屋さんで寿司と焼き鳥',gain:'忙しいときほど周りの顔色が見える。声をかけるタイミングが分かる',say:'花嫁修行だと思うようにしてます笑',sample:true,t:1}
+ {id:'s2',nick:'朝型になった元SE',start:'情報学部',via:'IT企業で3年',now:'保育士',gain:'お昼寝のシフト表を表計算で組んだら、先生たちの休憩がちゃんと取れるようになった',say:'プログラムより子どものほうが予測不能',sample:true,t:2},
+ {id:'s3',nick:'海の近くの元・研究員',start:'農学部 水産学科',via:'',now:'旅館のフロントと配膳',gain:'地元の魚の話をすると、お客さんがすごく喜んでくれる。研究テーマが接客の武器になった',say:'論文の代わりに献立表を読み込んでます',sample:true,t:1}
 ];
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const rand=()=>{const a=new Uint8Array(32);crypto.getRandomValues(a);return Array.from(a,b=>b.toString(16).padStart(2,'0')).join('')};
