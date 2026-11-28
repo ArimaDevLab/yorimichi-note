@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src https://mlztqonvezvyncsfdeuk.supabase.co; img-src 'self' data:">
 <title>まわり道ノート</title>
+<meta name="description" content="遠回りした経歴を路線図にして、前向きに投稿・応援し合う場所。">
+<meta name="theme-color" content="#f7d6dc">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta property="og:title" content="まわり道ノート">
+<meta property="og:description" content="遠回りした経歴を路線図にして、前向きに投稿・応援し合う場所。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -159,9 +166,10 @@ footer{padding-bottom:calc(clamp(28px,4vw,56px) + var(--sab))}
   </div>
 </main>
 <footer class="band"><div class="wrap">
-  投稿はアプリを使う全員に公開されます。気になる投稿は「…」から通報・ブロックできます。
+  投稿はこのサイトを見る全員に公開されます。気になる投稿は「…」から通報・ブロックできます。
   <div class="settings">
-    <button id="sTerms">利用規約・プライバシー</button>
+    <button id="sTerms">利用規約</button>
+    <a href="privacy.html" style="align-self:center;font-size:13px;color:var(--mute);padding:10px 6px">プライバシーポリシー</a>
     <button id="sUnblock">ブロックをすべて解除</button>
     <button id="sDelete">自分のデータをすべて削除</button>
   </div>
@@ -176,8 +184,8 @@ footer{padding-bottom:calc(clamp(28px,4vw,56px) + var(--sab))}
     <li>本名、勤務先、学校名、連絡先など、自分や他人が特定できる情報を書かない。</li>
     <li>ルールに反する投稿は、予告なく非表示・削除することがあります。3人以上から通報された投稿は自動で非表示になります。</li>
   </ol>
-  <p><b>集めるデータ：</b>アカウント登録はありません。端末ごとに作るランダムなIDと、あなたが入力した投稿内容・反応・通報・ブロックだけを保存します。設定の「自分のデータをすべて削除」でいつでも消せます。</p>
-  <p class="note">詳しいプライバシーポリシー：https://arimadevlab.github.io/yorimichi-note/privacy.html</p>
+  <p><b>集めるデータ：</b>アカウント登録はありません。ブラウザごとに作るランダムなIDと、あなたが入力した投稿内容・反応・通報・ブロックだけを保存します。画面下の「自分のデータをすべて削除」でいつでも消せます。</p>
+  <p class="note"><a href="privacy.html" target="_blank" rel="noopener" style="color:var(--coral)">プライバシーポリシーを読む</a></p>
   <div class="actions"><button class="btn" id="agree">同意してはじめる</button></div>
 </div></div>
 
