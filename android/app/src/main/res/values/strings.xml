@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">まわり道ノート</string>
+    <string name="title_activity_main">まわり道ノート</string>
+    <string name="package_name">com.arimadevlab.yorimichinote</string>
+    <string name="custom_url_scheme">com.arimadevlab.yorimichinote</string>
+</resources>

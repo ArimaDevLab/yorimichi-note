@@ -1,0 +1,8 @@
+{
+  "appId": "com.arimadevlab.yorimichinote",
+  "appName": "まわり道ノート",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#f7d6dc"
+  }
+}
