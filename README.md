@@ -3,14 +3,14 @@
 遠回りした経歴を「路線図」にして、前向きに投稿・応援し合うウェブアプリです。
 
 - 公開URL: https://arimadevlab.github.io/yorimichi-note/
-- 画面: `docs/index.html`（HTML + CSS + JavaScript の1ファイル）
+- 画面: `index.html`（HTML + CSS + JavaScript の1ファイル）
 - データ保存: Supabase（プロジェクト `onstayly` 内の `ym_` で始まるテーブル。画面からは `ym_` で始まる関数だけを呼ぶ）
-- スマホのホーム画面に追加できます（`docs/manifest.webmanifest`）
+- スマホのホーム画面に追加できます（`manifest.webmanifest`）
 
 ## 公開のしかた
 
-Settings → Pages → Source: 「Deploy from a branch」、Branch: `main`、フォルダ: `/docs` → Save。
-数分で公開URLにアクセスできるようになります。以後は `docs/` を変更して push するだけで反映されます。
+Settings → Pages → Source: 「Deploy from a branch」、Branch: `main`、フォルダ: `/ (root)` → Save。
+数分で公開URLにアクセスできるようになります。以後は `index.html` などを変更して push するだけで反映されます。
 
 ## 入っている機能
 
